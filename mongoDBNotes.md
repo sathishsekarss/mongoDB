@@ -134,3 +134,6 @@ We use the connection string url to connect to mongodb server.  We can use the c
 ## SSL/TSL in mongodb connection string
 Instead of using username and password, we can use the ssl or tls certificate to connect to mongo db server.
 ssl or tls can be enabled by adding it to the end of the connection string.
+
+## indexing in mongodb
+Indexing in MongoDB is a way to speed up reads by storing a sorted subset of a collection's fields in a separate B-tree data structure with pointers back to the original documents. Think of it like the index at the back of a book: instead of scanning every document (COLLSCAN), MongoDB jumps straight to matching records.
