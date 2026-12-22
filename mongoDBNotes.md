@@ -137,3 +137,6 @@ ssl or tls can be enabled by adding it to the end of the connection string.
 
 ## indexing in mongodb
 Indexing in MongoDB is a way to speed up reads by storing a sorted subset of a collection's fields in a separate B-tree data structure with pointers back to the original documents. Think of it like the index at the back of a book: instead of scanning every document (COLLSCAN), MongoDB jumps straight to matching records.
+
+## replica vs sharding in database
+A shard splits your data into smaller chunks across nodes to scale storage and writes, while a replica copies the same data across nodes to boost read throughput and fault tolerance.
