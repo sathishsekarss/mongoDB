@@ -140,3 +140,6 @@ Indexing in MongoDB is a way to speed up reads by storing a sorted subset of a c
 
 ## replica vs sharding in database
 A shard splits your data into smaller chunks across nodes to scale storage and writes, while a replica copies the same data across nodes to boost read throughput and fault tolerance.
+
+## what is aggregation in mongodb ?
+Aggregation in MongoDB is a data-processing mechanism that filters, groups, transforms, and computes values across documents on the server before returning results. Think of it as MongoDB's counterpart to SQL GROUP BY and multi-step reporting queries, though it also handles array reshaping and joins.
